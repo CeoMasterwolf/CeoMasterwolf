@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo-masterwolf.jpg" alt="MasterWolf Agency" width="180"></p>
+
 # MasterWolf Agency
 
 ### Agencia de marketing digital en Chile para Latinoamérica
